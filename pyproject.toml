@@ -1,0 +1,30 @@
+[project]
+name = "swsi"
+version = "0.1.0"
+description = "Course in statistical inference applied to machine learning and data analysis"
+readme = "README.md"
+requires-python = ">=3.14.2"
+dependencies = [
+    "catboost>=1.2.10",
+    "cmaes>=0.13.0",
+    "flaml>=2.6.0",
+    "islp>=0.4.1",
+    "l0bnb>=1.0.0",
+    "lightgbm>=4.6.0",
+    "lime>=0.2.0.1",
+    "marimo>=0.23.3",
+    "matplotlib>=3.9.0",
+    "networkx>=3.6.1",
+    "numpy>=2.4.2",
+    "optuna>=4.8.0",
+    "optuna-integration[lightgbm]>=4.8.0",
+    "pandas>=3.0.1",
+    "pgmpy>=1.1.2",
+    "plotly>=6.6.0",
+    "pyzmq>=27.1.0",
+    "scikit-learn>=1.8.0",
+    "scipy>=1.17.1",
+    "shap>=0.51.0",
+    "statsmodels>=0.14.6",
+    "xgboost>=3.2.0",
+]
